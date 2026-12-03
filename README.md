@@ -1,2 +1,2 @@
 # MAAC
-Mission &amp; Attacker Controllers
+Mission vs. Attacker Controllers
