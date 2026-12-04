@@ -170,7 +170,7 @@ Set `params.useParallelPool = true` (needs Parallel Computing Toolbox). The `run
 
 ### Reproducibility
 
-With `seed = 'shuffle'`, each execution draws a new seed. The seeds that were actually used are saved with the results, and specific runs can be replayed with fixed per-run seeds. See [docs/reproducibility.md](docs/reproducibility.md).
+With `seed = 'shuffle'`, each execution draws a new seed. The seeds that were actually used are saved with the results, and specific runs can be replayed with fixed per-run seeds.
 
 ### Stale code generation
 

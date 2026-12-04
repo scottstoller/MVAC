@@ -2,7 +2,7 @@
 
 Every simulation is driven by a config file: a MATLAB script in `ConfigFiles/` that fills in the `params` struct. This page covers how configs are loaded, how to write and maintain them, how to add new parameters, and how code generation (MEX) depends on them.
 
-For the basics (running a config, the most common options), see the [README](../README.md#4-config-files--run-options).
+For the basics (running a config, the most common options), see the [README](index.md#4-config-files-run-options).
 
 ---
 

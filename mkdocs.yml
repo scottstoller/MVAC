@@ -1,0 +1,75 @@
+site_name: MVAC
+site_description: Mission vs. Attacker Controllers, a MATLAB simulator for multi-agent missions with attackers
+site_url: https://mvac.readthedocs.io/en/latest/   # change if the Read the Docs project slug differs
+repo_url: https://github.com/scottstoller/MVAC
+repo_name: scottstoller/MVAC
+edit_uri: edit/main/docs/
+copyright: Copyright &copy; 2026 the MVAC authors. Licensed under GPL-3.0.
+
+docs_dir: docs
+watch:
+  - README.md   # the home page is pulled in from README.md
+
+nav:
+  - Home: index.md
+  - User guide:
+      - Configuration: configuration.md
+      - Controllers: controllers.md
+      - Predators: predators.md
+      - Obstacles and targets: obstacles-and-targets.md
+      - Outputs and plotting: outputs.md
+  - Workflows:
+      - Training a neural controller: neural_training.md
+      - Weight tuning (AutoTuner): autotuner.md
+      - Running on SeaWulf: seawulf.md
+
+theme:
+  name: material
+  features:
+    - navigation.sections     # group pages under "User guide" / "Workflows"
+    - navigation.top          # "back to top" button
+    - navigation.footer       # previous / next links at the bottom of each page
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy       # copy button on code blocks
+    - content.action.edit     # "edit this page" link to GitHub
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true         # link icon next to each heading
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.snippets:        # lets docs/index.md include README.md
+      base_path: ["."]
+      check_paths: true
+
+validation:
+  links:
+    not_found: warn
+    anchors: warn             # with fail_on_warning, a broken #anchor fails the build
+    absolute_links: info
+    unrecognized_links: info
